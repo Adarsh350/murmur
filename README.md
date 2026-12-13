@@ -2,7 +2,7 @@
 
 Immersive site for a wetland trust and its dusk walks, with a living murmuration.
 
-**Live:** https://iyara-demo-murmuration.vercel.app
+**Live:** https://murmur-kappa-umber.vercel.app
 
 An immersive, multisensory single-page site: generative canvas visuals, scroll-driven scenes and an optional Web Audio soundscape (off by default, toggled from the nav). It is built with no framework and no build step, as a single `index.html`.
 
